@@ -1,0 +1,4480 @@
+{
+  "metadata": {
+    "descripcion": "Base híbrida: geografía real de La Guaira + datasets sintéticos calibrados",
+    "evento": "Sismo del 24 de junio - La Guaira",
+    "seed": 42,
+    "n_familias": 300,
+    "unidades": {
+      "distancia": "km por carretera (aprox.)",
+      "capacidad_personas": "cupos medidos en individuos",
+      "vacantes": "1 vacante por familia (jefe/a de hogar)"
+    }
+  },
+  "parroquias": [
+    "Caraballeda",
+    "Carayaca",
+    "Carlos Soublette",
+    "Caruao",
+    "Catia La Mar",
+    "El Junko",
+    "La Guaira",
+    "Macuto",
+    "Maiquetía",
+    "Naiguatá",
+    "Urimare"
+  ],
+  "sectores": [
+    "comercio",
+    "pesca",
+    "construccion",
+    "turismo",
+    "logistica_portuaria",
+    "salud",
+    "educacion",
+    "agricultura",
+    "transporte"
+  ],
+  "matriz_distancias_km": [
+    [
+      0,
+      37,
+      3,
+      56,
+      26,
+      20,
+      10,
+      4,
+      17,
+      11,
+      7
+    ],
+    [
+      37,
+      0,
+      40,
+      93,
+      24,
+      57,
+      27,
+      33,
+      20,
+      48,
+      31
+    ],
+    [
+      3,
+      40,
+      0,
+      53,
+      29,
+      17,
+      13,
+      7,
+      20,
+      8,
+      10
+    ],
+    [
+      56,
+      93,
+      53,
+      0,
+      82,
+      54,
+      66,
+      60,
+      73,
+      45,
+      63
+    ],
+    [
+      26,
+      24,
+      29,
+      82,
+      0,
+      46,
+      16,
+      22,
+      9,
+      37,
+      20
+    ],
+    [
+      20,
+      57,
+      17,
+      54,
+      46,
+      0,
+      30,
+      24,
+      37,
+      9,
+      27
+    ],
+    [
+      10,
+      27,
+      13,
+      66,
+      16,
+      30,
+      0,
+      6,
+      7,
+      21,
+      4
+    ],
+    [
+      4,
+      33,
+      7,
+      60,
+      22,
+      24,
+      6,
+      0,
+      13,
+      15,
+      3
+    ],
+    [
+      17,
+      20,
+      20,
+      73,
+      9,
+      37,
+      7,
+      13,
+      0,
+      28,
+      11
+    ],
+    [
+      11,
+      48,
+      8,
+      45,
+      37,
+      9,
+      21,
+      15,
+      28,
+      0,
+      18
+    ],
+    [
+      7,
+      31,
+      10,
+      63,
+      20,
+      27,
+      4,
+      3,
+      11,
+      18,
+      0
+    ]
+  ],
+  "familias_afectadas": [
+    {
+      "id_familia": "F0001",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.75,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0002",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0003",
+      "parroquia_origen": "Caruao",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.27,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0004",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0005",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.39,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0006",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.47,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0007",
+      "parroquia_origen": "Macuto",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.32,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0008",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0009",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.38,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0010",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0011",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.56,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0012",
+      "parroquia_origen": "Macuto",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.26,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0013",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.74,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0014",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0015",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0016",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.18,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0017",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 7,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.65,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0018",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.08,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0019",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.33,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0020",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.15,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0021",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.71,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0022",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0023",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.18,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0024",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.15,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0025",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.31,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0026",
+      "parroquia_origen": "Urimare",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0027",
+      "parroquia_origen": "Urimare",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.74,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0028",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.19,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0029",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0030",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.54,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0031",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0032",
+      "parroquia_origen": "Macuto",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.37,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0033",
+      "parroquia_origen": "Urimare",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.38,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0034",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.57,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0035",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.16,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0036",
+      "parroquia_origen": "El Junko",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0037",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.33,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0038",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.25,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0039",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.02,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0040",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.73,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0041",
+      "parroquia_origen": "Caruao",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0042",
+      "parroquia_origen": "Caruao",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.3,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0043",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.22,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0044",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.22,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0045",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.47,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0046",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0047",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.34,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0048",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.79,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0049",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0050",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.49,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0051",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0052",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0053",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.19,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0054",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0055",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.31,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0056",
+      "parroquia_origen": "Caruao",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.72,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0057",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.37,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0058",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0059",
+      "parroquia_origen": "El Junko",
+      "integrantes": 4,
+      "nivel_dano": 1,
+      "ayuda_recibida": 0.34,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0060",
+      "parroquia_origen": "El Junko",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0061",
+      "parroquia_origen": "Caruao",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0062",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0063",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.15,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0064",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0065",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.16,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0066",
+      "parroquia_origen": "Caruao",
+      "integrantes": 1,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.07,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0067",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0068",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0069",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0070",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.02,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0071",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.56,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0072",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0073",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.43,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0074",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 9,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0075",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.05,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0076",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.76,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0077",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0078",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0079",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.16,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0080",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0081",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0082",
+      "parroquia_origen": "Urimare",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.2,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0083",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.73,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0084",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0085",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.38,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0086",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0087",
+      "parroquia_origen": "El Junko",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0088",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.11,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0089",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.66,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0090",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0091",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0092",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.69,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0093",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.55,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0094",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.3,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0095",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.23,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0096",
+      "parroquia_origen": "Macuto",
+      "integrantes": 8,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.05,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0097",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0098",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 7,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.39,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0099",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0100",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.38,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0101",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0102",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0103",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.42,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0104",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0105",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.38,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0106",
+      "parroquia_origen": "Macuto",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0107",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.57,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0108",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.83,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0109",
+      "parroquia_origen": "Macuto",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.71,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0110",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.68,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0111",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0112",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0113",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0114",
+      "parroquia_origen": "El Junko",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.61,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0115",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.53,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0116",
+      "parroquia_origen": "Macuto",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0117",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.27,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0118",
+      "parroquia_origen": "Macuto",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0119",
+      "parroquia_origen": "Macuto",
+      "integrantes": 1,
+      "nivel_dano": 1,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0120",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0121",
+      "parroquia_origen": "Caruao",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0122",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.03,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0123",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0124",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.05,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0125",
+      "parroquia_origen": "El Junko",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.55,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0126",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 7,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.11,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0127",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0128",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 8,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0129",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.34,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0130",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0131",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.43,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0132",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.58,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0133",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.67,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0134",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.49,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0135",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.54,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0136",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.2,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0137",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 2,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0138",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.58,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0139",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0140",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.48,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0141",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.29,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0142",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0143",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "salud"
+    },
+    {
+      "id_familia": "F0144",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.57,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0145",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0146",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0147",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0148",
+      "parroquia_origen": "Urimare",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.2,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0149",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.27,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0150",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.78,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0151",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.03,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0152",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.58,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0153",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.69,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0154",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 8,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0155",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.53,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0156",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "salud"
+    },
+    {
+      "id_familia": "F0157",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.31,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0158",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0159",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0160",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.06,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0161",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.42,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0162",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.23,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0163",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0164",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.26,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0165",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.78,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0166",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.82,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0167",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0168",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0169",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 9,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.58,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0170",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 9,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.16,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0171",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.22,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0172",
+      "parroquia_origen": "Macuto",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.3,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0173",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0174",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0175",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.37,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0176",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.61,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0177",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 7,
+      "nivel_dano": 1,
+      "ayuda_recibida": 0.16,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0178",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.31,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0179",
+      "parroquia_origen": "Urimare",
+      "integrantes": 8,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0180",
+      "parroquia_origen": "El Junko",
+      "integrantes": 6,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0181",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.65,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0182",
+      "parroquia_origen": "Caruao",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.46,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0183",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0184",
+      "parroquia_origen": "Urimare",
+      "integrantes": 6,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.52,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0185",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.49,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0186",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.29,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0187",
+      "parroquia_origen": "Caruao",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.52,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0188",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0189",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.51,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0190",
+      "parroquia_origen": "El Junko",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.3,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0191",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.52,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0192",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 7,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.6,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0193",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.18,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0194",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0195",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.07,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0196",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.47,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "salud"
+    },
+    {
+      "id_familia": "F0197",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0198",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.5,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0199",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.39,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0200",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0201",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.61,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0202",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 5,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.53,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0203",
+      "parroquia_origen": "El Junko",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.59,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0204",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.26,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "salud"
+    },
+    {
+      "id_familia": "F0205",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0206",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0207",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.26,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0208",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.64,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0209",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.51,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0210",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.55,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0211",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 9,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0212",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.89,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0213",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0214",
+      "parroquia_origen": "Urimare",
+      "integrantes": 9,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.39,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0215",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.31,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0216",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0217",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.04,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0218",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.81,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0219",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.6,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0220",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 7,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.05,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0221",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 8,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.06,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0222",
+      "parroquia_origen": "Urimare",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0223",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0224",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.19,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0225",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0226",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0227",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 1,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0228",
+      "parroquia_origen": "Macuto",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0229",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.57,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0230",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.47,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0231",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.32,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0232",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.55,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0233",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.25,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0234",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.59,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0235",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.54,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0236",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.52,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0237",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.75,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0238",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 6,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0239",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0240",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0241",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.2,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0242",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0243",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.33,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0244",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.23,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0245",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 1,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0246",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.11,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0247",
+      "parroquia_origen": "Urimare",
+      "integrantes": 1,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.17,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0248",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0249",
+      "parroquia_origen": "Urimare",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.05,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0250",
+      "parroquia_origen": "Urimare",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0251",
+      "parroquia_origen": "Urimare",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.42,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0252",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.7,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0253",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.13,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0254",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.36,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0255",
+      "parroquia_origen": "Macuto",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.41,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0256",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.47,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0257",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.12,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0258",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.42,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0259",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0260",
+      "parroquia_origen": "Carlos Soublette",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.44,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0261",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.53,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0262",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.77,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0263",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.62,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0264",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0265",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.58,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0266",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0267",
+      "parroquia_origen": "Urimare",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.34,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0268",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 8,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.32,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0269",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0270",
+      "parroquia_origen": "Macuto",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.19,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0271",
+      "parroquia_origen": "El Junko",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "educacion"
+    },
+    {
+      "id_familia": "F0272",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.74,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0273",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.72,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0274",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 3,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.7,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0275",
+      "parroquia_origen": "Macuto",
+      "integrantes": 2,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.64,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0276",
+      "parroquia_origen": "Caruao",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.39,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0277",
+      "parroquia_origen": "Caruao",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.28,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0278",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.34,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0279",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.24,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0280",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 3,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.77,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0281",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 7,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.73,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0282",
+      "parroquia_origen": "Caruao",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.43,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0283",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.2,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0284",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.57,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0285",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.3,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0286",
+      "parroquia_origen": "Caraballeda",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.6,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 1.0
+      },
+      "sector_laboral": "turismo"
+    },
+    {
+      "id_familia": "F0287",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.66,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0288",
+      "parroquia_origen": "Maiquetía",
+      "integrantes": 4,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.75,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0289",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 4,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.14,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0290",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "transporte"
+    },
+    {
+      "id_familia": "F0291",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 7,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.35,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0292",
+      "parroquia_origen": "Macuto",
+      "integrantes": 5,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "pesca"
+    },
+    {
+      "id_familia": "F0293",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 5,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.56,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.7
+      },
+      "sector_laboral": "comercio"
+    },
+    {
+      "id_familia": "F0294",
+      "parroquia_origen": "Catia La Mar",
+      "integrantes": 3,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "medicos"
+        ],
+        "score_vulnerabilidad": 0.4
+      },
+      "sector_laboral": "construccion"
+    },
+    {
+      "id_familia": "F0295",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 6,
+      "nivel_dano": 5,
+      "ayuda_recibida": 0.4,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos",
+          "mayores"
+        ],
+        "score_vulnerabilidad": 0.6
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0296",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 1,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.21,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0297",
+      "parroquia_origen": "Naiguatá",
+      "integrantes": 2,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.59,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "agricultura"
+    },
+    {
+      "id_familia": "F0298",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 3,
+      "ayuda_recibida": 0.33,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0299",
+      "parroquia_origen": "La Guaira",
+      "integrantes": 5,
+      "nivel_dano": 4,
+      "ayuda_recibida": 0.45,
+      "vulnerabilidad": {
+        "etiquetas": [],
+        "score_vulnerabilidad": 0.0
+      },
+      "sector_laboral": "logistica_portuaria"
+    },
+    {
+      "id_familia": "F0300",
+      "parroquia_origen": "Carayaca",
+      "integrantes": 3,
+      "nivel_dano": 2,
+      "ayuda_recibida": 0.56,
+      "vulnerabilidad": {
+        "etiquetas": [
+          "ninos"
+        ],
+        "score_vulnerabilidad": 0.3
+      },
+      "sector_laboral": "agricultura"
+    }
+  ],
+  "zonas_receptoras": [
+    {
+      "parroquia_destino": "Caraballeda",
+      "capacidad_personas": 92,
+      "indice_abastecimiento": 0.77,
+      "vacantes_por_sector": {
+        "comercio": 7,
+        "pesca": 0,
+        "construccion": 4,
+        "turismo": 24,
+        "logistica_portuaria": 0,
+        "salud": 9,
+        "educacion": 0,
+        "agricultura": 0,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Carayaca",
+      "capacidad_personas": 173,
+      "indice_abastecimiento": 0.42,
+      "vacantes_por_sector": {
+        "comercio": 0,
+        "pesca": 0,
+        "construccion": 6,
+        "turismo": 0,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 3,
+        "agricultura": 15,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Carlos Soublette",
+      "capacidad_personas": 97,
+      "indice_abastecimiento": 0.74,
+      "vacantes_por_sector": {
+        "comercio": 13,
+        "pesca": 0,
+        "construccion": 4,
+        "turismo": 15,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 5,
+        "agricultura": 0,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Caruao",
+      "capacidad_personas": 152,
+      "indice_abastecimiento": 0.34,
+      "vacantes_por_sector": {
+        "comercio": 0,
+        "pesca": 6,
+        "construccion": 0,
+        "turismo": 2,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 0,
+        "agricultura": 6,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Catia La Mar",
+      "capacidad_personas": 63,
+      "indice_abastecimiento": 0.62,
+      "vacantes_por_sector": {
+        "comercio": 23,
+        "pesca": 17,
+        "construccion": 25,
+        "turismo": 11,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 0,
+        "agricultura": 0,
+        "transporte": 16
+      }
+    },
+    {
+      "parroquia_destino": "El Junko",
+      "capacidad_personas": 102,
+      "indice_abastecimiento": 0.38,
+      "vacantes_por_sector": {
+        "comercio": 0,
+        "pesca": 0,
+        "construccion": 0,
+        "turismo": 0,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 5,
+        "agricultura": 11,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "La Guaira",
+      "capacidad_personas": 85,
+      "indice_abastecimiento": 0.86,
+      "vacantes_por_sector": {
+        "comercio": 21,
+        "pesca": 11,
+        "construccion": 0,
+        "turismo": 14,
+        "logistica_portuaria": 24,
+        "salud": 14,
+        "educacion": 0,
+        "agricultura": 0,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Macuto",
+      "capacidad_personas": 75,
+      "indice_abastecimiento": 0.87,
+      "vacantes_por_sector": {
+        "comercio": 13,
+        "pesca": 6,
+        "construccion": 0,
+        "turismo": 17,
+        "logistica_portuaria": 0,
+        "salud": 4,
+        "educacion": 0,
+        "agricultura": 0,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Maiquetía",
+      "capacidad_personas": 53,
+      "indice_abastecimiento": 0.81,
+      "vacantes_por_sector": {
+        "comercio": 19,
+        "pesca": 0,
+        "construccion": 8,
+        "turismo": 0,
+        "logistica_portuaria": 29,
+        "salud": 13,
+        "educacion": 0,
+        "agricultura": 0,
+        "transporte": 23
+      }
+    },
+    {
+      "parroquia_destino": "Naiguatá",
+      "capacidad_personas": 175,
+      "indice_abastecimiento": 0.53,
+      "vacantes_por_sector": {
+        "comercio": 0,
+        "pesca": 16,
+        "construccion": 0,
+        "turismo": 1,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 0,
+        "agricultura": 9,
+        "transporte": 0
+      }
+    },
+    {
+      "parroquia_destino": "Urimare",
+      "capacidad_personas": 91,
+      "indice_abastecimiento": 0.68,
+      "vacantes_por_sector": {
+        "comercio": 11,
+        "pesca": 0,
+        "construccion": 6,
+        "turismo": 0,
+        "logistica_portuaria": 0,
+        "salud": 0,
+        "educacion": 12,
+        "agricultura": 0,
+        "transporte": 13
+      }
+    }
+  ]
+}
