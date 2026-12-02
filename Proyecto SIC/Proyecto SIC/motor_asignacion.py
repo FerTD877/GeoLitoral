@@ -19,6 +19,9 @@ import time
 
 import numpy as np
 
+from generador import construir_grafo_vial
+from rutas_contingencia import calcular_todas_rutas, construir_guia_decision
+
 # --------------------------------------------------------------------------
 # PARÁMETROS (fáciles de ajustar en la defensa)
 # --------------------------------------------------------------------------
@@ -240,6 +243,8 @@ def ejecutar_asignacion(datos: dict, tam_lote: int = TAM_LOTE) -> dict:
     parroquias = datos["parroquias"]
     idx = {p: i for i, p in enumerate(parroquias)}
     matriz = np.array(datos["matriz_distancias_km"], dtype=float)
+    grafo_vial = datos.get("grafo_vial_km") or construir_grafo_vial()
+    rutas_cache = calcular_todas_rutas(grafo_vial)
     estado = construir_estado(datos["zonas_receptoras"])
     familias = preparar_familias(datos["familias_afectadas"])
 
@@ -278,6 +283,22 @@ def ejecutar_asignacion(datos: dict, tam_lote: int = TAM_LOTE) -> dict:
                 "parroquia_destino": destino,
                 "distancia_km": float(matriz[idx[f["parroquia_origen"]], idx[destino]]),
             })
+
+    # Enriquecer casos en CONTINGENCIA con diagnóstico explícito, opciones y escalas
+    por_id = {f["id_familia"]: f for f in familias}
+    for r in resultados:
+        if r["tipo_asignacion"] == "CONTINGENCIA":
+            fam = por_id[r["id_familia"]]
+            umbral = umbral_abastecimiento(fam["score_vulnerabilidad"])
+            guia = construir_guia_decision(
+                fam, estado, matriz, idx, parroquias, grafo_vial,
+                umbral, top=3, rutas_cache=rutas_cache,
+            )
+            r["motivo_contingencia"] = {
+                "codigo": guia["diagnostico"]["codigo"],
+                "detalle": guia["diagnostico"]["detalle"],
+            }
+            r["opciones_contingencia"] = guia["opciones"]
 
     verificar_invariantes(estado)
     return {
@@ -323,6 +344,11 @@ def main():
     for t, c in por_tipo.items():
         print(f"  {t:<13}: {c:>4} familias ({100 * c / n:.1f}%)")
     print(f"  Personas reubicadas con vivienda (Plan A): {pers_a}/{pers_total} ({100 * pers_a / pers_total:.1f}%)")
+    cont = [r for r in res if r["tipo_asignacion"] == "CONTINGENCIA"]
+    if cont:
+        print(f"  Motivos en CONTINGENCIA ({len(cont)} familias):")
+        ej = cont[0]
+        print(f"    - {ej['motivo_contingencia']['detalle']}")
     print(f"Resultados guardados en {a.salida}")
 
 

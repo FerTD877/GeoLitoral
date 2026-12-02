@@ -30,6 +30,31 @@ PARROQUIAS = [
 # Orden de filas/columnas = PARROQUIAS. Derivada de un grafo de tramos viales
 # (Catia La Mar-Maiquetía-La Guaira-Macuto-Caraballeda-Naiguatá-Caruao, más
 # los ramales a Carayaca y El Junko) con caminos mínimos.
+TRAMOS_VIALES = [
+    ("Caraballeda", "Carlos Soublette", 3),
+    ("Caraballeda", "Macuto", 4),
+    ("Carayaca", "Catia La Mar", 24),
+    ("Carayaca", "Maiquetía", 20),
+    ("Carlos Soublette", "Naiguatá", 8),
+    ("Caruao", "Naiguatá", 45),
+    ("Catia La Mar", "Maiquetía", 9),
+    ("El Junko", "Naiguatá", 9),
+    ("La Guaira", "Macuto", 6),
+    ("La Guaira", "Maiquetía", 7),
+    ("La Guaira", "Urimare", 4),
+    ("Macuto", "Urimare", 3),
+]
+
+
+def construir_grafo_vial() -> dict:
+    """Devuelve el grafo no dirigido de adyacencia vial {parroquia: {vecino: km}}."""
+    grafo = {p: {} for p in PARROQUIAS}
+    for u, v, km in TRAMOS_VIALES:
+        grafo[u][v] = km
+        grafo[v][u] = km
+    return grafo
+
+
 MATRIZ_DISTANCIAS = np.array([
     [0, 37, 3, 56, 26, 20, 10, 4, 17, 11, 7],
     [37, 0, 40, 93, 24, 57, 27, 33, 20, 48, 31],
@@ -184,6 +209,7 @@ def generar_base_datos(n_familias: int = 300, seed: int = 42) -> dict:
         },
         "parroquias": PARROQUIAS,
         "sectores": SECTORES,
+        "grafo_vial_km": construir_grafo_vial(),
         "matriz_distancias_km": MATRIZ_DISTANCIAS.astype(int).tolist(),
         "familias_afectadas": generar_familias(n_familias, rng),
         "zonas_receptoras": generar_zonas(rng),

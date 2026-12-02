@@ -34,6 +34,54 @@
     "agricultura",
     "transporte"
   ],
+  "grafo_vial_km": {
+    "Caraballeda": {
+      "Carlos Soublette": 3,
+      "Macuto": 4
+    },
+    "Carayaca": {
+      "Catia La Mar": 24,
+      "Maiquetía": 20
+    },
+    "Carlos Soublette": {
+      "Caraballeda": 3,
+      "Naiguatá": 8
+    },
+    "Caruao": {
+      "Naiguatá": 45
+    },
+    "Catia La Mar": {
+      "Carayaca": 24,
+      "Maiquetía": 9
+    },
+    "El Junko": {
+      "Naiguatá": 9
+    },
+    "La Guaira": {
+      "Macuto": 6,
+      "Maiquetía": 7,
+      "Urimare": 4
+    },
+    "Macuto": {
+      "Caraballeda": 4,
+      "La Guaira": 6,
+      "Urimare": 3
+    },
+    "Maiquetía": {
+      "Carayaca": 20,
+      "Catia La Mar": 9,
+      "La Guaira": 7
+    },
+    "Naiguatá": {
+      "Carlos Soublette": 8,
+      "Caruao": 45,
+      "El Junko": 9
+    },
+    "Urimare": {
+      "La Guaira": 4,
+      "Macuto": 3
+    }
+  },
   "matriz_distancias_km": [
     [
       0,
